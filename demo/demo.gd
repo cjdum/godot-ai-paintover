@@ -7,7 +7,12 @@
 extends Node3D
 
 const TOWARD := Vector3(0.458, 0.669, 0.586)      # from the street toward the camera: a high isometric view from the south-east
-const PAINTED := "res://demo/painted"
+# A new place copies this script's idea: extend it and override these, _build() and _lamps().
+var painted_dir := "res://demo/painted"
+var tile_centres: Array[Vector3] = [Vector3(-10, 2, -2), Vector3(10, 2, -2)]
+var tile_width := 30.0
+var follow_limit := 9.0       # the camera stops this far from the middle, before it would see past the painting
+var walk_range := 19.0
 
 var place: PaintedPlace
 var cam: Camera3D
@@ -24,7 +29,7 @@ func _ready() -> void:
 	_environment()
 	place = PaintedPlace.new()
 	place.name = "Street"
-	place.painting = "" if args.has("--labels") else PAINTED
+	place.painting = "" if args.has("--labels") else painted_dir
 	place.show_labels = args.has("--labels")
 	add_child(place)
 	_build()
@@ -41,6 +46,11 @@ func _ready() -> void:
 	add_child(cam)
 	cam.current = true
 	_follow()
+	if args.has("--pixel"):
+		# the 3D pixel-art camera on top: same scene, rendered as stable pixel art
+		var pixel := PixelCamera.new()
+		pixel.pixel_size = 3
+		add_child(pixel)
 	var layer := CanvasLayer.new()
 	add_child(layer)
 	hud = Label.new()
@@ -72,7 +82,7 @@ func _ready() -> void:
 		if a.begins_with("--capture="):
 			await get_tree().process_frame
 			# two tiles along the street, each 30 m across, from the camera's own angle
-			await place.capture(a.substr(10), cam.global_basis, [Vector3(-10, 2, -2), Vector3(10, 2, -2)] as Array[Vector3], 30.0)
+			await place.capture(a.substr(10), cam.global_basis, tile_centres, tile_width)
 			print("captured to ", a.substr(10))
 			get_tree().quit()
 
@@ -80,7 +90,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	_t = float(Engine.get_process_frames()) / 30.0 if _frame_time else _t + delta
 	# walk the street and back
-	var x := sin(_t * 0.18) * 19.0
+	var x := sin(_t * 0.18) * walk_range
 	var vx := cos(_t * 0.18)
 	walker.position = Vector3(x, 0.0, 0.6 + sin(_t * 0.5) * 0.6)
 	walker.rotation.y = PI * 0.5 if vx > 0.0 else -PI * 0.5
@@ -96,7 +106,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		KEY_1:
 			place.show_labels = not place.show_labels
 			if place.painting == "":
-				place.painting = PAINTED
+				place.painting = painted_dir
 			place.refresh()
 		KEY_2:
 			place.reflection = 0.0 if place.reflection > 0.0 else 1.0
@@ -113,7 +123,7 @@ func _hud() -> void:
 
 func _follow() -> void:
 	# follow the walker, but stop before the camera would see past the ends of the painted street
-	var at := Vector3(clampf(walker.position.x, -9.0, 9.0) if walker != null else 0.0, 1.5, -1.0)
+	var at := Vector3(clampf(walker.position.x, -follow_limit, follow_limit) if walker != null else 0.0, 1.5, -1.0)
 	cam.global_position = at + TOWARD * 60.0
 	cam.look_at(at, Vector3.UP)
 

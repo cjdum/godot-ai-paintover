@@ -1,0 +1,18 @@
+The attached image is a flat-colour layout of part of a harbour plaza in a video game, seen from the game's fixed high isometric camera. Turn it into the finished painted scene. It will be projected back onto these exact shapes in the game, so every shape must stay exactly where it is, at the same size and with the same outline: laid over the layout, every floor edge, wall edge, red shape, green panel and pink shape must line up. Add nothing that stands up from the ground outside the red shapes. Inside the shapes, design everything yourself.
+
+The place: a cozy fantasy fishing harbour at dusk. Narrow, crooked half-timbered houses with plaster and dark beams, a cobbled quay, wooden boats, market stalls with striped awnings, flower boxes. Warm, lived-in and charming, like a storybook town. Not modern, not sci-fi, no neon.
+
+What the flat colours mean (they are labels, not final colours):
+- LIGHT GREY: the cobbled quay people walk on, worn round cobblestones in warm grey, with a few flagstone paths. Keep its outline EXACTLY.
+- DARK BLUE-GREY ground: the harbour water: deep, calm, teal-green with a few small ripples. Flat colour, no reflections.
+- RED-ORANGE shapes: things standing on the quay or floating. Invent each one, all different, each inside its shape: market stalls with striped awnings and baskets of fish and fruit, a stone fountain, barrels and crates and nets, wooden benches, iron lantern posts with lanterns on top; the ones on the water are small wooden fishing boats. NOT red-orange in the result unless painted so on purpose.
+- YELLOW-GREEN panels in the walls: wooden doors, shop windows and upstairs windows with small panes, lit warm from inside. NOT yellow-green.
+- PINK shapes: small hanging shop signs on iron brackets, painted wood, with simple pictures (a fish, a loaf, a key). No words, no faces.
+- VIOLET: the house walls: cream, ochre and pale blue plaster with dark timber frames, ivy, flower boxes under windows. NOT violet or purple in the result.
+- DARK SLATE BLUE on top: roofs: dark slate and terracotta tiles, chimneys.
+- MID GREY bar out over the water: a wooden pier with posts and rope.
+- GREY strip: the quay's stone edge, big dressed stone blocks.
+
+LIGHT, the most important rule: paint the ground and the walls as if under flat, even light. NO cast light, NO light pools on the ground, NO reflections on the water, NO shadows, NO glow haze: the game adds all light, shadow and reflection itself. But everything that is itself a light source is painted switched on, warm and bright: lanterns, lit windows.
+
+Style: detailed, hand-painted storybook concept art with crisp edges, warm and cozy colours. Not pixel art. No people, no characters, no text, no border.

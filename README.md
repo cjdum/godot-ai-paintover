@@ -1,9 +1,8 @@
-<h1 align="center">AI Paints Your 3D Level. The Lighting Stays Real.</h1>
+<h1 align="center">Boxes to a Painted, Lit Level in 4 Minutes</h1>
 
 <p align="center">
-  <b>Block out a Godot level in boxes. An image model paints it from your camera, and the paint is projected back onto the geometry.</b><br>
-  Lamps light it, signs glow, the wet street reflects whatever moves, and characters walk behind painted objects.<br>
-  The demo street below took two images and a few minutes.
+  <b>Claude Code writes the level as boxes. Codex paints it from your camera. Godot projects the paint back onto the 3D shapes and lights it live.</b><br>
+  Real geometry, real lamps, a reflecting floor, characters walking behind painted objects, and an optional pixel-art camera on top.
 </p>
 
 <p align="center">
@@ -12,6 +11,18 @@
   <img alt="Codex CLI" src="https://img.shields.io/badge/scripted%20with-Codex%20CLI-26d7e8">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-7a5cff">
 </p>
+
+<p align="center">
+  <img src="media/harbour_steps.jpg" width="100%" alt="Four timed steps: boxes at 0:46, flat label capture at 1:09, Codex painting at 3:56, the painted harbour lit live through a pixel camera at 4:09">
+  <br><sub>A brand-new place, timed. <b>Every step, command and prompt is in <a href="showcase/STEPS.md">showcase/STEPS.md</a>.</b> Nothing retouched by hand.</sub>
+</p>
+
+<p align="center">
+  <img src="media/harbour_walk.webp" width="100%" alt="Walking the finished harbour through the pixel camera">
+  <br><sub>Walking the finished harbour through the pixel camera (<a href="media/harbour_walk.mp4">MP4</a>). The blue capsule is a live character.</sub>
+</p>
+
+## The second place: a neon street
 
 <p align="center">
   <img src="media/demo_before_after.jpg" width="100%" alt="Left: the demo street as plain boxes in Godot. Right: the same frame after the paint-over, with shops, signs, stalls and reflections">
@@ -90,6 +101,8 @@ Start your prompt from [`prompts/TEMPLATE.txt`](prompts/TEMPLATE.txt). [`prompts
 
 | | |
 |---|---|
+| [`showcase/`](showcase) | **Lantern Harbour**, the timed 4-minute place: its boxes, captures, paintings and [every step](showcase/STEPS.md). Run with `-- --pixel` for the pixel camera. |
+| [`addons/pixel_camera/`](addons/pixel_camera) | The [3D pixel-art camera](https://github.com/cjdum/godot-3d-pixel-art), bundled for the showcase. |
 | [`addons/painted_place/`](addons/painted_place) | **PaintedPlace**: tags the blockout, captures it, loads the painting, projects it with live light. **PlanarMirror**: wet-floor reflections. |
 | [`tools/codex_img.sh`](tools/codex_img.sh) | Generates one image on your ChatGPT plan through the Codex CLI. For a fuller version with batches, edits and a Claude Code plugin, see [**codex-imagegen**](https://github.com/cjdum/codex-imagegen). |
 | [`tools/paint_tiles.sh`](tools/paint_tiles.sh) | Paints every tile, each with its own list of contents. Skips tiles already painted. |

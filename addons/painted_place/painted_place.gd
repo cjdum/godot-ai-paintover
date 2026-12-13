@@ -44,6 +44,8 @@ const FLOOR_LABELS := ["floor", "road"]
 @export var show_labels := false
 ## Floors reflect the scene through a planar mirror.
 @export var wet_floors := true
+## Floor labels that stay dry, e.g. ["floor"] for a dry quay beside reflecting water ("road").
+@export var dry_labels: PackedStringArray = []
 ## The height of the floors the mirror reflects in.
 @export var floor_height := 0.0
 @export_group("Light")
@@ -166,7 +168,7 @@ func _sync() -> void:
 		m.set_shader_parameter("lit_k", lit)
 		m.set_shader_parameter("own_k", unlit_floor)
 		m.set_shader_parameter("glow_k", glow)
-		m.set_shader_parameter("mirror_k", reflection if (wet_floors and on) else 0.0)
+		m.set_shader_parameter("mirror_k", reflection if (wet_floors and on and not label in dry_labels) else 0.0)
 		m.set_shader_parameter("puddles", puddles)
 		if on:
 			var x: Array = _frame["x"]

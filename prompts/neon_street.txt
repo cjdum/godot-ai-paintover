@@ -1,0 +1,17 @@
+The attached image is a flat-colour layout of part of a street in a video game, seen from the game's fixed high isometric camera. Turn it into the finished painted scene. It will be projected back onto these exact shapes in the game, so every shape must stay exactly where it is, at the same size and with the same outline: laid over the layout, every floor edge, wall edge, red shape, green panel and pink shape must line up. Add nothing that stands up from the ground outside the red shapes. Inside the shapes, design everything yourself.
+
+The place: a pedestrian night-market street in the dense downtown of a huge neon city in the far future. Sleek, bright, busy and expensive-looking, not run down: clean dark glass, black steel and ceramic panels, polished stone, fresh asphalt. No rust, no laundry, no shanty additions, no bricked-up windows, no grime.
+
+What the flat colours mean (they are labels, not final colours):
+- LIGHT GREY: the pedestrian street. Keep its outline EXACTLY. Dark stone and ceramic pavers with inset LED guide strips, drain grates, a few inlaid logos. Keep it clear and readable.
+- DARK BLUE-GREY ground: an asphalt traffic lane beside the street, at the same level, with lane arrows and kerbs.
+- RED-ORANGE shapes: things that stand on the ground. Invent each one, all different, each inside its shape: sleek food stalls with counters and lit sign boxes, vending machines, benches, planters with small trees; the ones in the traffic lane are parked vehicles. NOT red-orange in the result unless painted so on purpose.
+- YELLOW-GREEN panels in the walls: shopfronts and doors, open and brightly lit from inside, floor-to-ceiling glass. NOT yellow-green.
+- PINK shapes: signs and screens, all switched on: neon sign boxes, tall blade signs, video walls. Invented logos and a mix of scripts, bold and graphic. No real brand names, no real or famous fictional place names, NO faces on any sign.
+- VIOLET: the lower floors of tall buildings rising out of the picture: dark glass and black panels with lit windows in varied patterns, neon tube outlines along edges and ledges. NOT violet or purple in the result: dark blue-black glass and steel.
+- MID GREY bars: black steel gantries edged with LED strips.
+- GREY: steps and low walls, polished stone with an LED strip under the lip.
+
+LIGHT, the most important rule: paint the ground and the walls as if under flat, even light. NO cast light, NO coloured light pools on the ground, NO reflections of lights on the ground, NO puddle highlights, NO shadows, NO glow haze: the game adds all light, shadow and wet reflections itself. But everything that is itself a light source is painted switched on, bright and saturated: neon signs, screens, LED strips, lit shop interiors, lit windows, vending machine fronts.
+
+Style: detailed, dense, hand-painted concept art with crisp edges; dark cool surfaces with a great deal of saturated neon in pink, cyan, amber and green. Not pixel art. No people, no characters, no rain, no border, no text overlay.

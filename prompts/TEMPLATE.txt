@@ -1,0 +1,17 @@
+The attached image is a flat-colour layout of [part of a PLACE] in a video game, seen from the game's fixed [high isometric / top-down] camera. Turn it into the finished painted scene. It will be projected back onto these exact shapes in the game, so every shape must stay exactly where it is, at the same size and with the same outline: laid over the layout, every floor edge, wall edge, red shape, green panel and pink shape must line up. Add nothing that stands up from the ground outside the red shapes. Inside the shapes, design everything yourself.
+
+The place: [TWO OR THREE SENTENCES: what it is, its mood, its materials.] [WHAT IT IS NOT: "no rust, no grime", "not medieval", ...]
+
+What the flat colours mean (they are labels, not final colours):
+- LIGHT GREY: [the ground people walk on, and its real material]. Keep its outline EXACTLY.
+- DARK BLUE-GREY ground: [ground at the same level where nobody walks].
+- RED-ORANGE shapes: things that stand on the ground. [What kinds.] Invent each one, all different, each inside its shape. NOT red-orange in the result.
+- YELLOW-GREEN panels in the walls: [shopfronts / doors / windows]. NOT yellow-green.
+- PINK shapes: [signs / screens / banners]. No real brand or place names. No faces.
+- VIOLET: [walls, and their real material]. NOT violet or purple in the result.
+- MID GREY bars: [gantries, ledges, bridges].
+- GREY: [steps and low walls].
+
+LIGHT, the most important rule: paint the ground and the walls as if under flat, even light. NO cast light, NO coloured light pools on the ground, NO reflections, NO puddle highlights, NO shadows, NO glow haze: the game adds all light, shadow and reflection itself. But everything that is itself a light source is painted switched on, bright and saturated: [lamps, signs, screens, lit windows, fire].
+
+Style: [the art style]. No people, no characters, no border, no text overlay.

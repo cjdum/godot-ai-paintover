@@ -1,8 +1,9 @@
-<h1 align="center">AI Paint-Over for Godot 4</h1>
+<h1 align="center">AI Paints Your 3D Level. The Lighting Stays Real.</h1>
 
 <p align="center">
-  <b>Turn a grey-box level into a hand-painted one.</b><br>
-  An image model paints your blockout from the game camera. Godot projects the paint back onto the 3D shapes and lights it live,<br>so characters walk behind things, lamps light the paint, and the wet street reflects whatever moves.
+  <b>Block out a Godot level in boxes. An image model paints it from your camera, and the paint is projected back onto the geometry.</b><br>
+  Lamps light it, signs glow, the wet street reflects whatever moves, and characters walk behind painted objects.<br>
+  The demo street below took two images and a few minutes.
 </p>
 
 <p align="center">
@@ -90,7 +91,7 @@ Start your prompt from [`prompts/TEMPLATE.txt`](prompts/TEMPLATE.txt). [`prompts
 | | |
 |---|---|
 | [`addons/painted_place/`](addons/painted_place) | **PaintedPlace**: tags the blockout, captures it, loads the painting, projects it with live light. **PlanarMirror**: wet-floor reflections. |
-| [`tools/codex_img.sh`](tools/codex_img.sh) | **Generate images from the terminal on your ChatGPT plan**, through the Codex CLI. Runs one at a time with a lock, so several scripts or agents can share it. Useful on its own. |
+| [`tools/codex_img.sh`](tools/codex_img.sh) | Generates one image on your ChatGPT plan through the Codex CLI. For a fuller version with batches, edits and a Claude Code plugin, see [**codex-imagegen**](https://github.com/cjdum/codex-imagegen). |
 | [`tools/paint_tiles.sh`](tools/paint_tiles.sh) | Paints every tile, each with its own list of contents. Skips tiles already painted. |
 | [`tools/join_tiles.py`](tools/join_tiles.py) | Joins painted tiles into one painting (needs Pillow and NumPy). |
 | [`prompts/`](prompts) | The prompt that worked, and a fill-in template. |
@@ -184,6 +185,7 @@ It's the art pipeline of a neon-noir game I built in Godot with AI agents. Every
 </p>
 
 **More from the same game:**
+- [**codex-imagegen**](https://github.com/cjdum/codex-imagegen): give Claude Code image generation, on the ChatGPT plan you already pay for. No API key.
 - [**godot-3d-pixel-art**](https://github.com/cjdum/godot-3d-pixel-art): make a 3D game look like crisp pixel art with no shimmer. One node.
 - [**claude-gamedev-skills**](https://github.com/cjdum/claude-gamedev-skills): six skills that make Claude Code think like a game designer.
 

@@ -2,7 +2,7 @@
 config_version=5
 
 [application]
-config/name="Painted Places demo"
+config/name="AI Paint-Over demo"
 run/main_scene="res://demo/demo.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 

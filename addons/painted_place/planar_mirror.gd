@@ -5,7 +5,7 @@
 # left out of the mirror (`leave_out`), so a floor reflects what stands on it and over it.
 #
 # It mirrors whichever camera actually draws the floor: the viewport's camera, or, when a PixelCamera
-# (github.com/cjdum/godot-pixel-camera) is drawing the scene at low resolution, that PixelCamera's copy camera, at the
+# (github.com/cjdum/godot-3d-pixel-art) is drawing the scene at low resolution, that PixelCamera's copy camera, at the
 # same low resolution, so the reflection is pixel art too.
 class_name PlanarMirror
 extends Node3D

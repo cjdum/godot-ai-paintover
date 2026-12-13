@@ -1,8 +1,8 @@
-<h1 align="center">Boxes to a Painted, Lit Level in 4 Minutes</h1>
+<h1 align="center">Plain Boxes to a Painted Neon Street</h1>
 
 <p align="center">
-  <b>Claude Code writes the level as boxes. Codex paints it from your camera. Godot projects the paint back onto the 3D shapes and lights it live.</b><br>
-  Real geometry, real lamps, a reflecting floor, characters walking behind painted objects, and an optional pixel-art camera on top.
+  <b>AI paint-over for Godot 4: block a level out in boxes, an image model paints it from your camera, and the paint is projected back onto the real 3D geometry.</b><br>
+  Then real lights, wet-floor reflections and any post-process look you like go on top, live, while you play.
 </p>
 
 <p align="center">
@@ -13,16 +13,22 @@
 </p>
 
 <p align="center">
+  <a href="media/versions.mp4"><img src="media/versions.webp" width="100%" alt="One street in my game, one camera: plain boxes, then the AI painting, then live lights, then reflections, then ten different looks, then real gameplay"></a>
+  <br><sub>One camera, one street from my game. Boxes, then the painting, then live lights, then reflections, then ten looks, then gameplay. <a href="media/versions.mp4">Watch the MP4</a>.</sub>
+</p>
+
+<sub>The paint-over, live light and mirror floor are in this addon. The pixel looks are the <a href="https://github.com/cjdum/godot-3d-pixel-art">3D pixel-art camera</a>; the comic, ink and oil looks are post-process presets from my game.</sub>
+
+## Try it on a new place: 4 minutes, every step timed
+
+<p align="center">
   <img src="media/harbour_steps.jpg" width="100%" alt="Four timed steps: boxes at 0:46, flat label capture at 1:09, Codex painting at 3:56, the painted harbour lit live through a pixel camera at 4:09">
   <br><sub>A brand-new place, timed. <b>Every step, command and prompt is in <a href="showcase/STEPS.md">showcase/STEPS.md</a>.</b> Nothing retouched by hand.</sub>
 </p>
 
-<p align="center">
-  <img src="media/harbour_walk.webp" width="100%" alt="Walking the finished harbour through the pixel camera">
-  <br><sub>Walking the finished harbour through the pixel camera (<a href="media/harbour_walk.mp4">MP4</a>). The blue capsule is a live character.</sub>
-</p>
 
-## The second place: a neon street
+
+## The demo that ships with it
 
 <p align="center">
   <img src="media/demo_before_after.jpg" width="100%" alt="Left: the demo street as plain boxes in Godot. Right: the same frame after the paint-over, with shops, signs, stalls and reflections">

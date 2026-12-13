@@ -34,7 +34,14 @@ It fits games with a camera that keeps one angle: isometric and top-down 3D, lik
 
 ## The demo
 
-DEMO_MEDIA
+<p align="center">
+  <img src="media/demo_before_after.jpg" width="100%" alt="The demo street as labelled boxes, and the same frame painted">
+  <br><sub>The demo: the boxes in <code>demo/demo.gd</code>, and the same frame after two Codex paintings</sub>
+</p>
+
+<p align="center"><img src="media/demo_walk.webp" width="100%" alt="The painted demo street with a walker and live reflections"></p>
+
+The painting in `demo/painted` was made by the tools in this repo from `demo/capture`, with `prompts/neon_street.txt` and the lists in `demo/contents`. The walker is a plain capsule: it is lit by the same lamps and shows in the wet floor.
 
 Keys: `1` labels / painting, `2` reflections, `3` lamps.
 
@@ -69,7 +76,7 @@ await place.capture("res://my_place/capture", camera.global_basis,
 tools/paint_tiles.sh my_place/capture my_place/painted my_prompt.txt my_place/contents
 ```
 
-Codex uses the model in your Codex config. If it fails with "not supported when using Codex with a ChatGPT account", pick one your plan has for this run: `CODEX_IMG_MODEL=<model> tools/paint_tiles.sh ...`. On failure the script prints the end of Codex's own output, so you can see why.
+Codex uses the model in your Codex config. If every call fails with "not supported when using Codex with a ChatGPT account", update the Codex CLI first (`brew upgrade codex` or `npm i -g @openai/codex`): an old CLI asks for models that no longer exist. To pick a model for one run: `CODEX_IMG_MODEL=<model> tools/paint_tiles.sh ...`. On failure the script prints the end of Codex's own output, so you can see why.
 
 Any image model works: paint the tiles however you like and save them with the same names. The script uses Codex because it's on a plan many people already pay for, and it can be scripted.
 
@@ -100,6 +107,7 @@ These cost a lot of images to find out:
 - **Nothing tall between the camera and walkable ground.** A thing of height h hides about 1.1 × h of floor behind it at a 42° camera. Keep the near side low; let tall walls on the far side rise out of the frame.
 - No two faces within a few centimetres of each other: they flicker in the capture and in the game.
 - Faces the capture can't see get whatever was painted in front of them, so keep the game camera near the capture angle.
+- **Where two tiles overlap, they were painted separately and may disagree** (in the demo, one tile painted a box as scooters, the other as a van). `join_tiles.py` lets the later tile in `tiles.json` win, with a soft edge. Keep overlaps narrow, and name the things in the overlap the same way in both tiles' contents lists.
 
 ## Settings
 

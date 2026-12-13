@@ -112,7 +112,8 @@ func _hud() -> void:
 
 
 func _follow() -> void:
-	var at := Vector3(walker.position.x if walker != null else 0.0, 1.5, -1.0)
+	# follow the walker, but stop before the camera would see past the ends of the painted street
+	var at := Vector3(clampf(walker.position.x, -9.0, 9.0) if walker != null else 0.0, 1.5, -1.0)
 	cam.global_position = at + TOWARD * 60.0
 	cam.look_at(at, Vector3.UP)
 

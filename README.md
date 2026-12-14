@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <img src="media/demo_before_after.jpg" width="100%" alt="Left: the demo street as plain boxes in Godot. Right: the same frame after the paint-over, with shops, signs, stalls and reflections">
+  <br><sub><b>Left:</b> the demo level, made of plain boxes. <b>Right:</b> the same frame after two AI paintings. The blue capsule is a live character.</sub>
+</p>
+
+<p align="center">
   <a href="media/versions.mp4"><img src="media/versions.webp" width="100%" alt="One street in my game, one camera: plain boxes, then the AI painting, then live lights, then reflections, then ten different looks, then real gameplay"></a>
   <br><sub>One camera, one street from my game. Boxes, then the painting, then live lights, then reflections, then ten looks, then gameplay. <a href="media/versions.mp4">Watch the MP4</a>.</sub>
 </p>
@@ -30,10 +35,7 @@
 
 ## The demo that ships with it
 
-<p align="center">
-  <img src="media/demo_before_after.jpg" width="100%" alt="Left: the demo street as plain boxes in Godot. Right: the same frame after the paint-over, with shops, signs, stalls and reflections">
-  <br><sub><b>Left:</b> the demo level, made of plain boxes. <b>Right:</b> the same frame after two AI paintings. The blue capsule is a live character.</sub>
-</p>
+Open `demo/demo.tscn` and run it (F6) to walk the painted street above with a live character, lights and reflections. Pressing Play runs the harbour from the timed walkthrough.
 
 ## Who it's for
 
